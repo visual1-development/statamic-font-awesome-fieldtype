@@ -1,0 +1,123 @@
+/**
+ * Font Awesome Fieldtype Styles
+ * @package Visual1\FontAwesome
+ * @version 1.0.0
+ */
+
+/* Font Awesome Free CSS fallback */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css");
+
+/* Search highlighting */
+.font-awesome-fieldtype mark {
+    @apply bg-yellow-200 dark:bg-yellow-400 text-gray-900 px-1 rounded;
+}
+
+/* V-select dropdown styling */
+.font-awesome-fieldtype .vs__dropdown-toggle {
+    @apply border-gray-300 dark:border-dark-900 bg-white dark:bg-dark-700 rounded-lg;
+}
+
+.font-awesome-fieldtype .vs__dropdown-toggle:focus-within {
+    @apply ring-2 ring-blue-500 dark:ring-dark-blue-100 ring-offset-2 border-blue-500 dark:border-dark-blue-100;
+}
+
+.font-awesome-fieldtype .vs__search {
+    @apply text-gray-900 dark:text-dark-100;
+}
+
+.font-awesome-fieldtype .vs__search::placeholder {
+    @apply text-gray-400 dark:text-dark-150;
+}
+
+.font-awesome-fieldtype .vs__dropdown-menu {
+    @apply max-h-80 shadow-lg border-gray-200 dark:border-dark-900 bg-white dark:bg-dark-800;
+}
+
+.font-awesome-fieldtype .vs__dropdown-option {
+    @apply text-gray-900 dark:text-dark-100;
+}
+
+.font-awesome-fieldtype .vs__dropdown-option--highlight {
+    @apply bg-blue-50 dark:bg-dark-600 text-blue-900 dark:text-dark-100;
+}
+
+.font-awesome-fieldtype .vs__selected {
+    @apply text-gray-700 dark:text-dark-100;
+}
+
+.font-awesome-fieldtype .vs__selected i {
+    @apply text-blue-600 dark:text-dark-blue-100 mr-2;
+}
+
+.font-awesome-fieldtype .vs__clear,
+.font-awesome-fieldtype .vs__open-indicator {
+    @apply text-gray-400 dark:text-dark-150 hover:text-gray-600 dark:hover:text-dark-100;
+}
+
+/* Loading spinner */
+.font-awesome-fieldtype .vs__spinner {
+    border-color: theme('colors.blue.500') !important;
+    border-top-color: transparent !important;
+    border-right-color: transparent !important;
+    border-bottom-color: transparent !important;
+}
+
+.dark .font-awesome-fieldtype .vs__spinner {
+    border-color: theme('colors.dark.blue.100') !important;
+}
+
+/* Form inputs */
+.font-awesome-fieldtype input[type="color"] {
+    @apply w-8 h-8 rounded border border-gray-300 dark:border-dark-900 cursor-pointer;
+    -webkit-appearance: none;
+    appearance: none;
+    padding: 0;
+    background: none;
+}
+
+.font-awesome-fieldtype input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+    border: none;
+    border-radius: 0.375rem;
+    overflow: hidden;
+    background: transparent;
+}
+
+.font-awesome-fieldtype input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: 0.375rem;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Firefox color input styling */
+.font-awesome-fieldtype input[type="color"]::-moz-color-swatch {
+    border: none;
+    border-radius: 0.375rem;
+}
+
+/* Additional dark mode fixes for color picker */
+.dark .font-awesome-fieldtype input[type="color"] {
+    background-color: transparent;
+}
+
+.dark .font-awesome-fieldtype input[type="color"]::-webkit-color-swatch-wrapper {
+    background-color: transparent;
+}
+
+.font-awesome-fieldtype select {
+    @apply border-gray-300 dark:border-dark-900 bg-white dark:bg-dark-700 text-gray-900 dark:text-dark-100;
+}
+
+/* Additional dark mode overrides */
+.dark .font-awesome-fieldtype mark {
+    @apply bg-yellow-400 text-gray-900;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .font-awesome-fieldtype .grid-cols-1.md\\:grid-cols-2 {
+        @apply grid-cols-1;
+    }
+}
